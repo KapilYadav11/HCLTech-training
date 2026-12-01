@@ -1,4 +1,7 @@
 // immutable classes
+
+import javaAdvance.Student;
+
 class ImmuClass {
     public static void main(String[] args) {
         Student s1 = new Student(24, "Kapil", "LNCT");
