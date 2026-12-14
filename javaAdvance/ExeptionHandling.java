@@ -1,12 +1,14 @@
 //import java.util.*;
 //public package javaAdvance;
 
+import java.util.ArrayList;
+
 class ExeptionHandling {
 
     public static void main(String[] args) {
 
         //code for the eception
-        
+
         // 1. Program for the ArithmeticEception
         // int a = 10;
         // int b = 0;
@@ -76,16 +78,28 @@ class ExeptionHandling {
 
 
         // 8. code to Handle the NumberFormatException
-        String invalidNumber = "Hello123";
+        // String invalidNumber = "Hello123";
 
-        try {
-            int result = Integer.parseInt(invalidNumber);
-            System.out.println("Converted number: " + result);
-        } catch (NumberFormatException e) {
-            System.out.println("Error: '" + invalidNumber + "' is not a valid integer.");
-        }
+        // try {
+        //     int result = Integer.parseInt(invalidNumber);
+        //     System.out.println("Converted number: " + result);
+        // } catch (NumberFormatException e) {
+        //     System.out.println("Error: '" + invalidNumber + "' is not a valid integer.");
+        // }
 
-        System.out.println("Program continues running smoothly.");
+        // System.out.println("Program continues running smoothly.");
+
+
+
+
+
+
+        // ERROR
+        // 1. OutOfMemoryError
+        // ArrayList<int[]> list = new ArrayList<>();
+        // while(true){
+        //     list.add(new int[1000000000]);
+        // }
 
     }
 }
